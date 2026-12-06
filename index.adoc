@@ -135,9 +135,11 @@ The internals of MMBase itself are pretty well i18ned. Encodings are taken care 
 
 
 == Sites still running on MMBase
-The most noticeable one is:
+We know about
 
 - https://openbeelden.nl/[open beelden] (https://github.com/beeldengeluid/openbeelden[source])
+
+- https://tacticalmediafiles.net/[tactical media files]
 
 There might be more?
 
